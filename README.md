@@ -36,7 +36,7 @@ rules).
 ## Quick start
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Yukanthdayalan/oresync360.git
 cd oresync360
 pip install -r requirements.txt
 
