@@ -1,0 +1,10 @@
+scenario,batch_hour,stockpile,layer,fe_pct,moisture_pct
+rake_bunching,0,Pile_A_HighGrade,1,62.15,5.53
+rake_bunching,0,Pile_A_HighGrade,2,63.7,4.95
+rake_bunching,0,Pile_A_HighGrade,3,63.3,5.29
+rake_bunching,0,Pile_B_MediumGrade,1,58.16,4.1
+rake_bunching,0,Pile_B_MediumGrade,2,58.57,4.02
+rake_bunching,0,Pile_B_MediumGrade,3,58.31,4.45
+rake_bunching,0,Pile_C_DryBuffer,1,60.24,5.56
+rake_bunching,0,Pile_C_DryBuffer,2,59.93,5.73
+rake_bunching,0,Pile_C_DryBuffer,3,59.4,5.55

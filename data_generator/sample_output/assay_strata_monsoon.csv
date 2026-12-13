@@ -1,0 +1,10 @@
+scenario,batch_hour,stockpile,layer,fe_pct,moisture_pct
+monsoon,0,Pile_A_HighGrade,1,62.15,17.53
+monsoon,0,Pile_A_HighGrade,2,63.7,16.95
+monsoon,0,Pile_A_HighGrade,3,63.3,17.29
+monsoon,0,Pile_B_MediumGrade,1,58.16,16.1
+monsoon,0,Pile_B_MediumGrade,2,58.57,16.02
+monsoon,0,Pile_B_MediumGrade,3,58.31,16.45
+monsoon,0,Pile_C_DryBuffer,1,60.24,17.56
+monsoon,0,Pile_C_DryBuffer,2,59.93,17.73
+monsoon,0,Pile_C_DryBuffer,3,59.4,17.55
